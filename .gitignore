@@ -1,0 +1,15 @@
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# node依赖
+node_modules/
+cloudfunctions/**/node_modules/
+
+# 微信开发者私有配置
+miniprogram/project.private.config.json
+project.private.config.json
+
+# 编辑器配置
+.idea/
+.vscode/

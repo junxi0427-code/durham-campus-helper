@@ -1,0 +1,28 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/list/index",
+    "pages/fav/index",
+    "pages/search/index",
+    "pages/feedback/index",
+    "pages/detail/index"
+  ],
+  "window": {
+    "backgroundColor": "#F6F6F6",
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#F6F6F6",
+    "navigationBarTitleText": "杜伦校园助手",
+    "navigationBarTextStyle": "black"
+  },
+  "tabBar": {
+    "list": [
+      { "pagePath": "pages/list/index", "text": "地点" },
+      { "pagePath": "pages/fav/index", "text": "收藏" },
+      { "pagePath": "pages/search/index", "text": "搜索" },
+      { "pagePath": "pages/feedback/index", "text": "反馈" }
+    ]
+  },
+  "sitemapLocation": "sitemap.json",
+  "style": "v2",
+  "lazyCodeLoading": "requiredComponents"
+}
